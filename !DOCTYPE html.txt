@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <img src="profile.jpg" class="profile" alt="Student Image">
+
+        <h2 id="name"></h2>
+        <p id="roll"></p>
+        <p id="dept"></p>
+    </div>
+
+    <script>
+        const student = {
+            name: "A.Trinadh",
+            roll: "2400080031",
+            department: "AI & Data Science"
+        };
+
+        document.getElementById("name").textContent = student.name;
+        document.getElementById("roll").textContent = "Roll Number: " + student.roll;
+        document.getElementById("dept").textContent = "Department: " + student.department;
+    </script>
+
+</body>
+</html>
